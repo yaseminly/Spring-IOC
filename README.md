@@ -8,7 +8,7 @@ Comprendre comment déléguer la création et la gestion des dépendances à Spr
 ## 🏗️ Architecture
 - **dao** : contient l’interface `ICalcul` et ses implémentations `CalculV1` / `CalculV2`
 - **metier** : contient `IGestion` et `Gestion` qui utilise `ICalcul`
-- **presentation** : contient les classes de test (`InstanciationStatique`, `SpringXml`, `SpringAnnotation`)
+- **presentation** : contient les classes de test (`PresDynamique`,`PresStatique` `SpringXml`, `SpringAnnotation`)
 - **resources** : contient le fichier `SpringConfig.xml`
 
 
